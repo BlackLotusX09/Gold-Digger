@@ -1,0 +1,6 @@
+[2025-11-08T06:22:40.402Z] Amount Paid: €299, Price per oz: €2134.4, Gold Bought: 0.140 oz
+[2025-11-08T06:24:41.765Z] Amount Paid: €29993, Price per oz: €2119.8, Gold Bought: 14.149 oz
+[2025-11-08T06:44:05.296Z] Amount Paid: €29993, Price per oz: €2137.64, Gold Bought: 14.031 oz
+[2025-11-08T06:44:12.508Z] Amount Paid: €29993, Price per oz: €2141.66, Gold Bought: 14.005 oz
+[2025-11-08T10:42:51.362Z] Amount Paid: €90, Price per oz: €2130.61, Gold Bought: 0.042 oz
+[2025-11-08T10:44:44.098Z] Amount Paid: €90, Price per oz: €2119.48, Gold Bought: 0.042 oz

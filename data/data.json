@@ -1,0 +1,38 @@
+[
+    {
+        "timestamp": "2025-05-19T12:41:46.917Z",
+        "amount_paid": 1000,
+        "price_per_oz": 2009.57,
+        "gold_sold_oz": 0.4976
+    },
+    {
+        "timestamp": "2025-05-19T12:59:29.293Z",
+        "amount_paid": 234,
+        "price_per_oz": 2235.38,
+        "gold_sold_oz": 0.1047
+    },
+    {
+        "timestamp": "2025-05-19T13:10:11.437Z",
+        "amount_paid": 1001,
+        "price_per_oz": 2018.50,
+        "gold_sold_oz": 0.4959
+    },
+    {
+        "timestamp": "2025-05-19T13:57:08.032Z",
+        "amount_paid": 22,
+        "price_per_oz": 1890.57,
+        "gold_sold_oz": 0.0116
+    },
+    {
+        "timestamp": "2025-05-19T14:13:04.448Z",
+        "amount_paid": 2002,
+        "price_per_oz": 2103.67,
+        "gold_sold_oz": 0.9517
+    },
+    {
+        "timestamp": "2025-05-21T09:05:47.566Z",
+        "amount_paid": 111,
+        "price_per_oz": 2234.31,
+        "gold_sold_oz": 0.0497
+    }
+]
